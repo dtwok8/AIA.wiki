@@ -1,0 +1,9 @@
+Zdroje podle kterých jsem instalovala openCV do linux Mint:
+http://docs.opencv.org/3.0-last-rst/doc/tutorials/introduction/linux_install/linux_install.html
+Netbeans, ale tam mi to nejde rozchodit
+https://thefreecoder.wordpress.com/2012/09/10/use-netbeans-to-work-with-opencv-on-ubuntuand-linux-mint-and-other-distros-too/
+Python
+http://www.pyimagesearch.com/2015/06/22/install-opencv-3-0-and-python-2-7-on-ubuntu/
+c++
+http://docs.opencv.org/trunk/db/df5/tutorial_linux_gcc_cmake.html
+
