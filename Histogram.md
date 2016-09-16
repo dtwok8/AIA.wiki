@@ -21,6 +21,11 @@ Barva a textura jsou považovány za dvě nejdůležitějní nizko-úrovňové (
 <p>
 Vygenerujeme vlastnost z obrázků ve třech rozdílních barevných prostor: RGB, HSV a LAB. Zatímco RGB je základní barevný prostor pro obrázkové zachycení a zobrazení, oba HSV a LAB izoluje důležité vzhledové charakteristiky které nezachycuje RGB. Například HSV(barevný tón, sytost barvy, hodnota jasu) barevného prostoru zákoduje množství světelného osvětlení a barvu v hodnotě jasu kanálu, a jas kanál z LAB je plánovan zachycující lidské vnímání jasu. RGB, HSV a LAB vlastnost je 16 bin za kanál histogramů v jejích příslušném barevném prostoru. K určení odpovídající vzdálenosti, ohodnotíme pomocí 4 běžných měřítek používaných pro histogramy a rozdělení(K L-divergence, X^2 statistika, L1 vzdálenost a L2 vzdálenost) na lidsky označených trénovacích datech z Corel5K datasetu. L1 vykonost nejlepší pro RGB a HSV, zatímco KL- divergence byla nalezena pro vhodný pro LAB vzdálenosti. Skrz zbytek papíru, RGB a HSV vzdálenosti zahrnují L1 měřítko a LAB vzdálenost zahrnuje KL - divergenci.
 </p>
-
-
+<b>Textura</b>
+<p>
+reprezentujeme texturu s Gabor a Haar Wavelets. Každý obrázek je firltrován s Gabor wavelets na třech škálách/váhách? a čtyř orientacích. Z každého z odpovídajících obrázků a historgram přes odpovídající (magnitudes? - rozsah závažnost) je postaven. Zřetězení těchto 12 histogramů je vlastností/rys vektor refer ?? to as Gabor. Druhý rys zachycuje kvantování Gabor fáze. The phase angle at each response pixel je průměrně přes 16x16 blocků v každém z 12 Gabor odpovídající obrázků. Tyto mean fáze rohů jsou quantized do 3 bitů (8 významových) a jsoou spojeny do vlastnotí vektorů  reffered to as GaborQ.
+</p>
+<p>
+Haar Wavelet reakce jsou generovany do blokově provázaných obrázků s Haar filtry a třemi různími orientacemi (horizontální, diagonální a vertikální). Reakce na různé škály jsou získány podle předvádění provázání s vhodným podvzorkováním obrázku. Po přeškálování obrázků na 64x64 pixelů, a Haar vlastnosti je generován zřetězením Haar response magnitudes (rozsah/závažnost) (tato vlastnost odpovídá Haar) Stejně jako Gabor vlastnost/funkce, mi také bereme v úvahu quantized verzy, kde znamení Haar odpovědí jsou quantized do tří hodnot (buď 0,1 nebo -1 když je odpověď nula, pozitivní nebo negativné, respektivě). Skrz text teto quantized funkce je odkazující jako HaarQ. My užíváme L1 vzdálenost pro všechny texture rysi.
+</p>
 RGB, HSV a LAB
