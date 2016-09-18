@@ -1,6 +1,7 @@
-RGB - Red, Green, Blue
-HSV - Hue(odstín, barva), Saturation and Value
--nejvíce odpovídá lidskému vnímání barev
+RGB - Red, Green, Blue <br />
+HSV - Hue(odstín, barva), Saturation and Value<br />
+-nejvíce odpovídá lidskému vnímání barev<br />
+LAB - http://www.fotoroman.cz/glossary/3_lab.htm<br />
 <ul>
 <li>
     Hue – barevný tón, převládající. Neboli odstín – barva odražená nebo procházející objektem. Měří se jako poloha na standardním barevném kole (0° až 360°). Obecně se odstín označuje názvem barvy.
