@@ -37,3 +37,19 @@ Joint Equal Contribution (JEC). Když Oštítkovaná trénovací data jsou nedos
 <b>L1 - Penalized Logistic Regression (Lasso[14])
 </p>
 RGB, HSV a LAB
+
+<h3>Histogram Terminology</h3>
+<p>
+Before using that function, we need to understand some terminologies related with histograms.
+</p>
+<ul>
+<li>
+bins :The histogram above shows the number of pixels for every pixel value, from 0 to 255. In fact, we used 256 values (bins) to show the above histogram. It could be 8, 16, 32 etc. OpenCV uses histSize to refer to bins.
+</li>
+<li>
+dims : It is the number of parameters for which we collect the data. In our case, we collect data based on intensity value. So, in our case, it is 1.
+</li>
+<li>
+range : It is the range of intensity values we want to measure. Normally, it is [0,256], ie all intensity values.
+</li>
+</ul>
