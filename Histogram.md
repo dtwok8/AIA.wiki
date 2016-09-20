@@ -53,3 +53,4 @@ dims : It is the number of parameters for which we collect the data. In our case
 range : It is the range of intensity values we want to measure. Normally, it is [0,256], ie all intensity values.
 </li>
 </ul>
+http://www.bogotobogo.com/python/OpenCV_Python/python_opencv3_image_histogram_calcHist.php
