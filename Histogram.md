@@ -5,25 +5,21 @@ Obrázkový histogram zachycuje četnost jednotlivých barevných složek obráz
 
 <H2>RGB</H2>
 <p>
-RGB (Red - červená, Green - zelená, Blue - modrá) 
-kde každé číslo 256 hodnot (0-255)
+RGB (Red - červená, Green - zelená, Blue - modrá) pro každou složku je možné dosáhnout jedné z 256 hodnot (0 - 255).
+
 </p> 
 
 <H2>HSV</H2>
 <p>
-HSV - Hue(odstín, barva), Saturation (Systost) and Value (Hodnota jasu, množsvtí bílého světla)<br />
-HSB (Hue, Saturation, Brigness) - jas <br />
-HSL (L- světlost) <br />
-HSL a HSV (HSB) dvě příbuzné reorezentace bodů v barevném prostoru, snaha přesněji, zůstat výpočtově jednoduchý
--nejvíce odpovídá lidskému vnímání barev<br />
-wikipedie <br />
+HSV - Hue(odstín, barva), Saturation (Systost) and Value (Hodnota jasu, množství bílého světla), jiné označení je HSB (Brigness - jas)<br />
+V některých případech se můžeme setkat i s příbuzným pojmem HSL(Lightness - světlost).
+Tento barevný model nejvíce odpovídá lidskému vnímání barev a zároveň se snaží zůstat výpočtově jednoduchý.  
 </p>
 
 <h2>LAB</h2>
 RGB i cmyk - závislí na konkrétním zařízení,  nemohou dosáhnout celého rozsahu barev, které vidí lidské oko
 LAB  který je shopen obsáhnout celé viditelné spektrum a navíc je nezávislý na zařízení
 LAB - http://www.fotoroman.cz/glossary/3_lab.htm<br />
-
 <ul>
 <li>
     Hue – barevný tón, převládající. Neboli odstín – barva odražená nebo procházející objektem. Měří se jako poloha na standardním barevném kole (0° až 360°). Obecně se odstín označuje názvem barvy.
@@ -82,3 +78,4 @@ http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_core/py_basic_ops/py_basic_o
 http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_colorspaces/py_colorspaces.html
 
 https://cs.wikipedia.org/wiki/Barevn%C3%BD_histogram
+https://www.quora.com/What-are-the-differences-between-RGB-HSV-and-CIE-Lab
