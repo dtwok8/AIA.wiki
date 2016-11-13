@@ -15,15 +15,6 @@ HSV - Hue(odstín, barva), Saturation (Systost) and Value (Hodnota jasu, množst
 V některých případech se můžeme setkat i s příbuzným pojmem HSL(Lightness - světlost).<br />
 Tento barevný model nejvíce odpovídá lidskému vnímání barev a zároveň se snaží zůstat výpočtově jednoduchý. 
 </p>
-
-<h2>LAB</h2>
-RGB i cmyk - závislí na konkrétním zařízení,  nemohou dosáhnout celého rozsahu barev, které vidí lidské oko
-Barevný model LAB je shopen obsáhnout celé viditelné spektrum a navíc je nezávislý na zařízení.
-Luminance (jas  dosahuje hodnot 0 - 100, kde 0% černá a 100% bílá), A a B jsou dvě barvonosné složky. A je ve směru červeno/zeleném a B se pohybuje ve směru modro/žlutém. 
-Lab se v praxi využivá například při doostrování fotografii ve photoshopu, doostřuje se pouze L složka, výhodou je že nám méně vyznikají tzv. artefakty což jsou nechtěné prvky vzniklé v obraze. 
-
-LAB - http://www.fotoroman.cz/glossary/3_lab.htm<br />
-http://fyzika.jreichl.com/main.article/view/1532-artefakty-obrazu
 <ul>
 <li>
     Hue – barevný tón, převládající. Neboli odstín – barva odražená nebo procházející objektem. Měří se jako poloha na standardním barevném kole (0° až 360°). Obecně se odstín označuje názvem barvy.
@@ -35,6 +26,15 @@ http://fyzika.jreichl.com/main.article/view/1532-artefakty-obrazu
     Value – hodnota jasu, množství bílého světla. Relativní světlost nebo tmavost barvy. Jas vyjadřuje kolik světla barva odráží, dalo by se také říct přidávání černé do základní barvy.
 </li>
 </ul>
+<h2>LAB</h2>
+RGB i cmyk jsou závislí na konkrétním zařízení,  nemohou dosáhnout celého rozsahu barev, které vidí lidské oko
+Barevný model LAB je shopen obsáhnout celé viditelné spektrum a navíc je nezávislý na zařízení.
+Luminance (jas  dosahuje hodnot 0 - 100, kde 0% černá a 100% bílá), A a B jsou dvě barvonosné složky. A je ve směru červeno/zeleném a B se pohybuje ve směru modro/žlutém. 
+Lab se v praxi využivá například při doostrování fotografii ve photoshopu, doostřuje se pouze L složka, výhodou je že nám méně vyznikají tzv. artefakty což jsou nechtěné prvky vzniklé v obraze. 
+
+LAB - http://www.fotoroman.cz/glossary/3_lab.htm<br />
+http://fyzika.jreichl.com/main.article/view/1532-artefakty-obrazu
+
 https://cs.wikipedia.org/wiki/HSV
 <h3>3.1 Funkce a vzdálenosti</h3>
 <p>
