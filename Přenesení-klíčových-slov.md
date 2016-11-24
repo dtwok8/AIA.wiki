@@ -1,4 +1,4 @@
-V práci se zabíváme přenesením klíčových slov
+V práci se zabýváme přenesením klíčových slov
 Navrhujeme jednoduchou metodu pro přenesení n klíčových slov k dotazovanému obrázku I (s vlnovkou) od K nejbližších sousedů v trénovací sadě. Let I<sub>i</sub> i = 1, ... K be these ...Označme si I<sub>i</sub>, i = 1,...,K tyto K nejbližší sousedí, seřezeny podle vzrůstající vzdálenosti (jako že I<sub>1</sub> je nejvíce podobný obrázek). Počet klíčových slov  associated ... přiřazen s I<sub>i</sub> je označen jako |I<sub>i</sub>|. Následně jsou kroky náše greedy labele transfer algoritmus. <br />
 <ul>
 <li>
