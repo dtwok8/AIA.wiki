@@ -1,5 +1,5 @@
 V práci se zabýváme přenesením klíčových slov
-Navrhujeme jednoduchou metodu pro přenesení n klíčových slov k dotazovanému obrázku I (s vlnovkou) od K nejbližších sousedů v trénovací sadě. Let I<sub>i</sub> i = 1, ... K be these ...Označme si I<sub>i</sub>, i = 1,...,K tyto K nejbližší sousedí, seřezeny podle vzrůstající vzdálenosti (jako že I<sub>1</sub> je nejvíce podobný obrázek). Počet klíčových slov  associated ... přiřazen s I<sub>i</sub> je označen jako |I<sub>i</sub>|. Následně jsou kroky náše greedy labele transfer algoritmus. <br />
+Navrhujeme jednoduchou metodu pro přenesení n klíčových slov k dotazovanému obrázku I (s vlnovkou) od K nejbližších sousedů v trénovací sadě. Mějme I<sub>i</sub>, i = 1,...,K kdy tyto K nejbližší sousedy, seřadíme podle vzrůstající vzdálenosti (tj. že I<sub>1</sub> je nejvíce podobný obrázek). Počet klíčových slov  associated(spojen, přiřazen) ... přiřazen s I<sub>i</sub> je označen jako |I<sub>i</sub>|. Následně jsou kroky náše greedy labele transfer algoritmus. <br />
 <ul>
 <li>
 1. Seřadíme klíčová sloba z I<sub>1</sub> podle jejich frequence v trénovacích datech 
@@ -22,4 +22,3 @@ Pokud bude počet klíčových slov v I<sub>1</sub><n <br />
 tak: seřadíme klíčová slova od sousedů I<sub>2</sub> do I<sub>k</sub> podle <br />
  - co výskyt v trénovacíh datech <br />
  - místní frekvence <br />
-``
