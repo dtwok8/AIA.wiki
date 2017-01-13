@@ -1,5 +1,8 @@
 <h1>O OpenCV</h1>
 
+
+http://opencv.org/downloads.html
+
 <h1>Nápověda</h1>
 <b>import the necessary packages:</b> <br />
 import cv2 <br />
