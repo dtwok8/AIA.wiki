@@ -1,5 +1,5 @@
 <h1>O OpenCV</h1>
-OpenCV (Open source computer vision) je knihovna vydávána pod licencí BSD a je volně k dispozici jak pro akademické účely tak pro komerční použití. Je vhodná pro použití v C++, C, Python a Java a podporuje operační systémy Windows, Linux, Mac OS, iOS a Android. <br />
+OpenCV (Open source computer vision) je knihovna vydávána pod licencí BSD a je volně k dispozici jak pro akademické účely tak pro komerční použití. Je vhodná pro použití v C++, C, Python a Javě dále podporuje operační systémy Windows, Linux, Mac OS, iOS a Android. <br />
 Knihovna byla navrhnuta pro výpočetní efektivitu v oblasti počítačového vidění a zpracování obrazu se zaměřením na zpracování obrazu v reálném čase. Z důvodu optimalizace byla napsána v C/C++.
 <p>
 
