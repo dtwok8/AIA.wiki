@@ -1,3 +1,6 @@
+<h1>O OpenCV</h1>
+
+<h1>Nápověda</h1>
 <b>import the necessary packages:</b> <br />
 import cv2 <br />
 import numpy as np <br />
