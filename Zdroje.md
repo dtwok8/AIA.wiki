@@ -7,4 +7,6 @@ Python <br />
 http://www.pyimagesearch.com/2015/06/22/install-opencv-3-0-and-python-2-7-on-ubuntu/ <br />
 c++ <br />
 http://docs.opencv.org/trunk/db/df5/tutorial_linux_gcc_cmake.html
+<br />
+https://otik.uk.zcu.cz/bitstream/handle/11025/7577/diplomka.pdf?sequence=1
 
