@@ -10,5 +10,6 @@ http://docs.opencv.org/trunk/db/df5/tutorial_linux_gcc_cmake.html
 <br />
 https://otik.uk.zcu.cz/bitstream/handle/11025/7577/diplomka.pdf?sequence=1 <br />
 descriptory <br />
-http://is.muni.cz/th/359552/fi_b/Bachelor_Thesis_359552_kxyqpzgu.pdf
-
+http://is.muni.cz/th/359552/fi_b/Bachelor_Thesis_359552_kxyqpzgu.pdf <br />
+barvy <br />
+https://otik.uk.zcu.cz/bitstream/handle/11025/7577/diplomka.pdf?sequence=1
