@@ -18,6 +18,9 @@ https://cs.wikipedia.org/wiki/OpenCV <br />
 http://opencv.org/downloads.html <br />
 
 <h1>Nápověda</h1>
+<b>Praktické věci:</b> <br />
+Zjištění verze opencv: pkg-config --modversion opencv <br />
+
 <b>import the necessary packages:</b> <br />
 import cv2 <br />
 import numpy as np <br />
