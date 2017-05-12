@@ -8,3 +8,6 @@ You need to execute bibtex an external program. In TeXmaker, I guess, F10 or F11
 
 až ti příště nepujde literatura a citace tak zkus f11 v texmakeru
 
+citace atributy:
+https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management
+
